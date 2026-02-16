@@ -1,0 +1,14 @@
+{
+  "name": "xrpl-dex-bot",
+  "version": "0.1.0",
+  "description": "XRPL DEX Trading Bot - Grid Trading Strategy",
+  "main": "src/bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/bot.js",
+    "monitor": "node src/monitor.js"
+  },
+  "dependencies": {
+    "xrpl": "^3.0.0"
+  }
+}
